@@ -13,7 +13,15 @@ const claimSummaryScenario = new ClaimSummaryScenario()
 
 When(/^the user creates new FNOL/, async function () {
     await navigationScenario.navigateToNewClaimWizard()
-    await fnolScenario.newFnolCreation()
+    await fnolScenario.searchOrCreatePolicy()
+    await fnolScenario.newPerson()
+    await fnolScenario.clickNext()
+    await fnolScenario.basicInformation()
+    await fnolScenario.clickNext()
+    await fnolScenario.addPropertyClaimInformation()
+    await fnolScenario.clickNext()
+    await fnolScenario.clickNext()
+    await fnolScenario.saveAndAssignClaim()
     await fnolScenario.readClaimNumber()
 });
 
