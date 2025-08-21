@@ -2,7 +2,8 @@
 Feature: Add Activity in Claim center
     As a user, I want to add or update activity transaction in claim center
 
-    @add_activity
+    @add_activity_cc
+     @add_activity
     Scenario: Adding the activity
         Given the user logs into the claims center as "superuser"
         And the user loads "cc" data "addActivity_01" from json "AddActivityTestData"
